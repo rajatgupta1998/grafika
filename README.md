@@ -1,6 +1,6 @@
 Grafika
 =======
-Fork of Grafika to run on modern Android.
+Fork of Grafika to run on modern Android. Made with a little help of AI too.
 
 Test device: GrapheneOS on Google Pixel 6A (Android 16 based)
 
